@@ -85,7 +85,7 @@ jobs:
           retention-days: 7
 
   deploy:
-    name: Deploy to Render
+    name: Deploy to Render 
     needs: [build, unit-tests, api-tests, ui-tests]
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
